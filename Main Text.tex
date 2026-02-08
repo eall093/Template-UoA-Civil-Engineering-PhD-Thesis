@@ -1,0 +1,154 @@
+\documentclass[a4paper,12pt,authoryear,oneside, print]{uathesis}
+\usepackage{graphicx}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{cmap}
+\usepackage{wrapfig}
+\usepackage{amssymb}
+\usepackage{moreverb}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{soul}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{adjustbox}
+\usepackage{tabularx}
+\usepackage{tabularray}
+\usepackage{multicol}
+\usepackage{listings}
+\usepackage{subcaption}
+\usepackage{tabularx}
+\usepackage[inline]{enumitem}
+\usepackage[table,usenames,dvipsnames]{xcolor}
+\usepackage{cleveref}
+\usepackage{multirow}
+
+\usepackage{rotating}
+\usepackage{makecell}
+\usepackage[acronym]{glossaries}
+\usepackage{glossary-mcols}
+\renewcommand*{\glspostdescription}{}
+
+\renewcommand{\glossarypreamble}{\vspace*{-4em}}
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
+
+\newcommand{\nolinefrac}[2]{\genfrac{}{}{0pt}{}{#1}{#2}}
+
+\usepackage[Lenny]{fncychap}
+\ChNameVar{\fontsize{18}{20}\usefont{OT1}{ptm}{m}{n}\selectfont}
+\ChTitleVar{\huge\bfseries\fontfamily{ptm}\selectfont}
+
+\usepackage{titlesec}
+
+\newtheorem{definition}{Definition}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\renewcommand\floatpagefraction{.9}
+\renewcommand\topfraction{.9}
+\renewcommand\bottomfraction{.9}
+\renewcommand\textfraction{.1}
+\setcounter{totalnumber}{50}
+\setcounter{topnumber}{50}
+\setcounter{bottomnumber}{50}
+
+\definecolor{light-gray}{gray}{0.95}
+\newcommand{\code}[1]{\colorbox{light-gray}{\texttt{#1}}}
+
+\newlist{questions}{enumerate}{2}
+\setlist[questions,1]{label=\textit{RQ\arabic*.},ref=\textit{RQ\arabic*}}
+\setlist[questions,2]{label=(\alph*),ref=\thequestionsi(\alph*)}
+
+\renewcommand{\figurename}{Figure}
+
+\begin{document}
+
+%% MODIFY THIS SECTION: 
+
+\title{Your Title}
+\author{Your Name}
+\subjectarea{Civil Engineering}
+\dept{Department of Civil and Environmental Engineering}
+\supervisor{Main Supervisor Name\par
+Co-Supervisor Name}
+\crest{\includegraphics[width=0.5\textwidth]{Figures/UOA_Logo.png}}
+\degreetitle{Doctor of Philosophy}
+\degreedate{2026} 
+\university{The University of Auckland}
+
+\maketitle
+
+\frontmatter
+
+\begin{abstract}
+\phantomsection
+
+Here is the abstract
+
+% Check the latest Uni of Auckland requirements
+
+\end{abstract}
+
+\begin{dedication}
+\phantomsection
+
+Dedicated to...
+
+\end{dedication}
+
+\begin{acknowledgements}
+\phantomsection
+
+I would like to express my sincere gratitude to... 
+
+% Complete this section of acknowledgements
+
+\end{acknowledgements}
+
+
+% Now generate the actual Table of Contents
+\setcounter{tocdepth}{1}
+\tableofcontents
+%\addtocontents{toc}{\vspace{-4em}}
+
+\begin{publications}
+\phantomsection
+\markboth{List of Publications}{List of Publications}
+
+The following articles have been published/submitted in the context of this thesis:
+
+\begin{itemize}
+    \item Article 1.
+    \item Article 2
+    \item Article 3.
+    \item Article 4.
+\end{itemize}
+\end{publications}
+
+\begin{publicationForms}
+\phantomsection
+\markboth{Co-authorship Forms}{Co-authorship Forms}
+
+% Here attach the forms. Example:
+% \includegraphics[scale=0.66]{Figures/YOUR_FIGURE.pdf}
+
+\end{publicationForms}
+
+\phantomsection
+\listoffigures
+
+\phantomsection
+\listoftables
+\mainmatter
+
+\include{sections/Chapter1}
+\include{sections/Chapter2}
+% include more chapters here...
+
+\backmatter
+
+\renewcommand{\refname}{References}
+\renewcommand{\bibname}{References}
+\bibliographystyle{apalike}
+\bibliography{bibliography.bib}
+
+\end{document}
